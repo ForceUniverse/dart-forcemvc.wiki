@@ -1,4 +1,4 @@
-For the dependency injection of Force & ForceMVC we are using (wired)[https://github.com/ForceUniverse/wired]!
+For the dependency injection of Force & ForceMVC we are using [wired](https://github.com/ForceUniverse/wired)!
 
 The following components in ForceMVC are di components.
 
