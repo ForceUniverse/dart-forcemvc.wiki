@@ -45,3 +45,4 @@ In your web folder or your view folder create the about.html file. You can put {
 #### Advanced ####
 
 * [[Create your own viewrender]]
+* [[Dependency injection]]
