@@ -42,6 +42,8 @@ part 'controller/aboutcontroller.dart'
 
 In your web folder or your view folder create the about.html file. You can put {{locale}} into the page to display the locale to the user. The "locale" variable sits in your model so you can use it on your page.
 
+Please run 'pub build' or go to 'Tools > pub build (generate js)' before you continue. It will then generate a build/web folder that will be consumed by ForceMVC!
+
 #### Advanced ####
 
 * [[Create your own viewrender]]
